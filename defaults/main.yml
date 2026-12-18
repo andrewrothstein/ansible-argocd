@@ -1,6 +1,6 @@
 ---
 # defaults file for argocd
-argocd_ver: v3.6.6
+argocd_ver: v3.6.7
 argocd_mirror: https://github.com/argoproj/argo-cd/releases/download
 argocd_arch_map:
   aarch64: arm64
@@ -4425,3 +4425,19 @@ argocd_checksums:
     darwin-arm64: sha256:b13b5c39a353e522c5d4390cbba6808b4b383c3043b411d7143fe100a2840817
     # https://github.com/argoproj/argo-cd/releases/download/v3.6.6/argocd-windows-amd64.exe
     windows-amd64: sha256:938f169cbbb128df1346154da2dd65d52e844b07dd48dfcf3afc521f77a1abb0
+  # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/cli_checksums.txt
+  v3.6.7:
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-amd64
+    linux-amd64: sha256:ba0626c66c1edb9f2e0b19ed3bae641c9994c915abb586e3ff226a58bd19034b
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-arm64
+    linux-arm64: sha256:073bd0bb7efd6c3d095aeed40b251e59146cec8cb29b75131a343c9679864bc4
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-ppc64le
+    linux-ppc64le: sha256:fad94321a91327ed13a4b2bf7c4260564e198a71f592e0b7db8b5cb682c021e7
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-linux-s390x
+    linux-s390x: sha256:d2b079386568193eeca2e0c06b6bb5a99eae3e95ccdebd96e6b7740a08fee1ba
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-darwin-amd64
+    darwin-amd64: sha256:074d70b74141389e105e8a774273fd7e858ba1604ae6d4f8fe0bf730d6c05d47
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-darwin-arm64
+    darwin-arm64: sha256:168a58e90048f265b832d404e6fc892067279c8d7f163a8b28c6840bf3571404
+    # https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-windows-amd64.exe
+    windows-amd64: sha256:8fad8112b13ffc671555ef11a4db9bfa753a2d9b131aed7d9c9258a450975d8a
